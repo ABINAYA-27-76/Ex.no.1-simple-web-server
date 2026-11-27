@@ -1,7 +1,7 @@
 ## Ex 01 -Simple Web Server using Spring Boot
-**Name:**  Bakkiyalakshmi E
+**Name:**  Abinaya A
 
-**Reg No:** 212223220012
+**Reg No:** 212223040003
 
 ## AIM:
 To develop a Simple Web Server using Spring Boot that can handle basic HTTP requests and return appropriate responses through RESTful endpoints.
